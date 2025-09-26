@@ -1,0 +1,39 @@
+.main_box{
+    margin: 20px auto;    /* căn giữa outer */
+    width: 60%;
+    text-align: center;
+}
+.title_box .tren{
+    background-color: cyan;
+    margin: 0 auto;
+    border: 3px solid black;
+    border-radius: 25px 25px 0 0 ;
+    width: 40%;
+    font-size: 40px;
+    font-weight: bold;
+    box-shadow: 8px 8px 8px rgba(0, 0, 0, 0.5);
+}
+.title_box .duoi{
+    background-color: cyan;
+    margin: 0 auto;
+    border: 3px solid black;
+    border-radius: 0 0 25px 25px ;
+    width: 40%;
+    font-size: 40px;
+    font-weight: bold;
+    box-shadow: 8px 8px 8px rgba(0, 0, 0, 0.5);
+}
+.main_table table{
+    margin: 0 auto;
+    text-align: left;
+}
+.padding_right{
+    padding-right: 50px;
+    text-align: left;
+}
+.title_box img {
+    width: 40px;
+    height: auto;
+    float: left;
+
+}
